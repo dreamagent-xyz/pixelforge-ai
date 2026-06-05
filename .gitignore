@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment files with secrets
+backend/.env
+frontend/.env
+
+# Data directories
+data/uploads/
+data/backups/
+data/*.sqlite
+*.log
+
+# Build artifacts
+frontend/dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+*.pem
+*.key
+devils.pem
