@@ -124,7 +124,7 @@ Recommended:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/vikrant-project/pixelforge-ai.git
+git clone https://github.com/dreamagent-xyz/pixelforge-ai.git
 cd pixelforge-ai
 
 # 2. Run the installer
@@ -156,7 +156,7 @@ yarn build
 # - MongoDB Community Server
 
 # 2. Clone and setup backend
-git clone https://github.com/vikrant-project/pixelforge-ai.git
+git clone https://github.com/dreamagent-xyz/pixelforge-ai.git
 cd pixelforge-ai\backend
 python -m venv venv
 .\venv\Scripts\activate
